@@ -1,0 +1,6 @@
+{
+  "name": "Outcome Memories 2D: Alliance Survival",
+  "description": "Juego 2D de supervivencia estilo Outcome Memories con personajes Cámara, Speaker y TV enfrentando a Dark Speaker Zombie en Green Hill Zone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
